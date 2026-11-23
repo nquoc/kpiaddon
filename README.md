@@ -10,6 +10,14 @@ Hệ thống đối soát tự động và theo dõi tiến độ KPI Addon dàn
 
 ---
 
+## 📌 Mốc thời gian xét dữ liệu đợt 23/11
+* **Payment:** Ngày xét cuối là **21/11/2026**
+* **HĐĐT & CKS:** Ngày xét cuối là **20/11/2026**
+* **Kship:** Thời gian tạo ticket (Tạo TK) xét đến **22/11/2026**
+*(Các ca phát sinh hoặc đạt điều kiện sau mốc trên sẽ được ghi nhận tính bù vào đợt kế tiếp)*
+
+---
+
 ## 📈 Tổng quan tiến độ đợt 23/11/2026
 
 * **Toàn đội (29 Nhân sự):** 1.210 / 1.615đ (**74.9%**)
