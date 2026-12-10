@@ -1,4 +1,4 @@
-# 📊 Báo Cáo Đối Soát KPI Addon, Active & Tổng Điểm (Chốt 30/11/2026)
+# 📊 Báo Cáo Đối Soát KPI Addon, Active & Tổng Điểm Tháng 12 (Chốt 10/12/2026)
 
 Hệ thống đối soát tự động và theo dõi toàn diện tiến độ KPI CSKH Offline.
 
@@ -6,31 +6,29 @@ Hệ thống đối soát tự động và theo dõi toàn diện tiến độ K
 
 👉 **Link xem trên điện thoại:** [https://nquoc.github.io/kpiaddon/](https://nquoc.github.io/kpiaddon/)  
 👉 **Bản bảng chi tiết Desktop:** [https://nquoc.github.io/kpiaddon/desktop.html](https://nquoc.github.io/kpiaddon/desktop.html)  
-👉 **Tải file Excel đầy đủ 6 sheets:** [Bao_Cao_Doi_Soat_KPI_Addon_3011.xlsx](Bao_Cao_Doi_Soat_KPI_Addon_3011.xlsx)
+👉 **Tải file Excel đầy đủ 6 sheets:** [Bao_Cao_Doi_Soat_KPI_Addon_1012.xlsx](Bao_Cao_Doi_Soat_KPI_Addon_1012.xlsx)
 
 ---
 
-## 📌 Mốc thời gian xét dữ liệu đợt 30/11
-* **Payment:** Ngày xét cuối 30/11 (đã có trường `date_5active` đối soát mốc 5 ngày)
-* **HĐĐT & CKS:** Ngày xét cuối là ngày 30/11
-* **Kship:** Thời gian xét đến 30/11
-*(Các ca phát sinh hoặc đủ điều kiện sau mốc trên sẽ được hệ thống xét bù vào kỳ chốt kế tiếp)*
+## 📌 Mốc thời gian xét dữ liệu đợt 10/12
+* **Payment:** Ngày xét cuối 09/12 (sử dụng cột `date_5active` xét bù T11 ➔ T12)
+* **HĐĐT & CKS:** Ngày xét cuối là ngày 09/12
+* **Kship:** Tạm chưa trừ (file BI Kship 10/12 đang lọc Online nên chưa có dữ liệu Offline)
+*(Các ca mới check-in đầu T12 chưa đủ 5 ngày hoặc chưa xuất HĐ sẽ tự động cộng ở đợt kế tiếp khi khách hoàn tất)*
 
 ---
 
-## 📈 Tổng quan tiến độ toàn đội (30/11/2026)
-* **💎 Addon Thực tính:** **1.560 / 1.615đ (96.6%)** — 15/29 NS đạt ≥100%
-* **⚡ Active:** **3.044 / 2.430đ (125.3%)** — Vượt KPI Active
-* **🎯 Điểm Tổng:** **12.395 / 10.740đ (115.4%)** — Vượt KPI Điểm Tổng
+## 📈 Tổng quan tiến độ toàn đội (10/12/2026 — 30 Nhân sự)
+* **💎 Addon Thực tính:** **600 / 1.650đ (36.4%)** — Tự ghi nhận: 825đ (50.0%) | 16/30 NS đạt tiến độ ≥30%
+* **⚡ Active:** **1.150 / 2.480đ (46.4%)** — Vượt tiến độ 1/3 tháng
+* **🎯 Điểm Tổng:** **5.057 / 10.960đ (46.1%)** — Vượt tiến độ 1/3 tháng
 
-### 👑 Team Nguyễn Ái Quốc (16 NS):
-* **Addon Thực tính:** **925 / 890đ (103.9%)** — **ĐÃ VƯỢT TARGET 100%!**
-* **Active:** 1.580 / 1.340đ (117.9%)
-* **Tổng điểm:** 6.746 / 5.920đ (114.0%)
-* **9 nhân sự đạt ≥100% Addon:** Lê Cao Minh Đức (175.0%), Đặng Duy Khương (141.7%), Trịnh Đức Phong (133.3%), Lương Trọng Đạo (125.0%), Nguyễn Hà Anh Vũ (122.2%), Nguyễn Hoàng Khang (111.1%), Thượng Thái Hiếu (108.3%), Nguyễn Hưng Hải (100.0%), Võ Khánh Duy (100.0%).
+### 👑 Team Nguyễn Ái Quốc (17 NS — có thêm 8409 Trương Hải Hà):
+* **Addon Thực tính:** **375 / 925đ (40.5%)** — Tự ghi nhận: 545đ | 10/17 NS đạt ≥30%
+* **Active:** 609 / 1.390đ (43.8%)
+* **Tổng điểm:** 2.780 / 6.140đ (45.3%)
 
 ### 🚀 Team Trần Việt Anh (13 NS):
-* **Addon Thực tính:** **635 / 725đ (87.6%)**
-* **Active:** 1.464 / 1.090đ (134.3%)
-* **Tổng điểm:** 5.649 / 4.820đ (117.2%)
-* **6 nhân sự đạt ≥100% Addon:** Đặng Lê Tiến Thành (126.7%), Mai Đức Minh (122.2%), Trần Minh Đồng (120.0%), Lê Ngọc Thắng (108.3%), Vũ Mạnh Tuấn (108.3%), Phạm Hưng Lập (100.0%).
+* **Addon Thực tính:** **225 / 725đ (31.0%)** — Tự ghi nhận: 280đ | 6/13 NS đạt ≥30%
+* **Active:** 541 / 1.090đ (49.6%)
+* **Tổng điểm:** 2.277 / 4.820đ (47.2%)
